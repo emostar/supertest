@@ -13,7 +13,7 @@
   "devDependencies": {
     "mocha": "*",
     "should": "*",
-    "express": "3.0.0beta4"
+    "express": "4.22.0"
   },
   "keywords": [
     "superagent",
